@@ -1,0 +1,40 @@
+# Python environments, bytecode, and test caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Downloaded PlantVillage images (download again with datasets/download_plantvillage.py)
+datasets/PlantVillage/
+
+# Generated data and presentation artifacts
+AgriVision_Phase2_Report_Content.md
+artifacts/dataset_splits.csv
+artifacts/reports/
+artifacts/plots/
+artifacts/samples/
+
+# Local generated caches
+artifacts/.torch_cache/
+artifacts/.mplconfig/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local tool and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Runtime logs
+*.log
